@@ -1,0 +1,52 @@
+/*body*/
+body{
+    background-image:url('../img/4907157.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+/* logos */
+.logos-sice{width:100%; margin:-50px auto 0 auto;}
+.logos-siceint{width:50%;  display:flex; margin:0 auto 0 auto;}
+.logos-siceint .logo1{width:50%;  padding:3%;}
+.logos-siceint .logo1 img{width:100%; display:block; height:auto;}
+
+.logos-siceint .logo2{width:50%; padding-top: 5px; }
+.logos-siceint .logo2 img{width:65%; display:block; margin:0 auto; height:auto;}
+
+/* heads */
+.textos1{margin-bottom:50px; text-align:center;}
+.textos1 h3{color:#088A85;}
+.textos1 h2{color:#9BB4C0; font-size:1.5em;}
+.textos1 h2 a{color:#FE9A2E; text-decoration:none;}
+.textos1 h2 a:hover{color:#F5DA81;}
+.textos1 img{width:65px;}
+
+/*casillas*/
+.logincasillas{width: 50%; margin:0 auto;}
+.casillas{}
+
+/*ventana modal*/
+.caja-boton button{ display:block; margin:0 auto 50px auto; }
+.certi_elec{}
+.certi_elec .modal-dialog{margin-top: 15% !important;}
+.certi_elec .modal-dialog .modal-content{}
+.tex-modal a{color:#088A85; text-decoration:none;}
+.tex-modal a:hover{color:#A9F5F2;}
+
+.alert{
+    border-radius: 5px;
+    border: none;
+    font-size: 1em;
+    padding: 5px;
+    margin-top: 40px;
+}
+
+.izquierda1{
+    float:left;
+}
+
+/*#cerrarModal {
+    white-space: nowrap;
+    padding: 8px 12px;
+}*/
